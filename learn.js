@@ -1,7 +1,7 @@
-let a = 1
-let b = "2";
-
-console.log(a* b)
 
 
-// type coersion
+
+
+const value = Math.random()*6
+
+console.log(value)
