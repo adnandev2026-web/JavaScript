@@ -1,11 +1,10 @@
+const numbers = [1, 2, 3, 4, 5];
 
-
-
-
-for (let index = 0; index < array.length; index++) {
-    const element = array[index];
-    let j = 3;
-    while (j < 2) {
-        console.log(3)
+const result = numbers.reduce((acc, curr)=>{
+    if(curr>3){
+        acc.push(curr);
     }
-}
+    return acc
+}, [])
+
+console.log(result)
