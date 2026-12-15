@@ -1,4 +1,4 @@
-.header{
+.center{
     text-align: center;
 }
 .course-card{
@@ -9,4 +9,9 @@
 }
 #course-container{
     display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.bottomSpace{
+    margin-bottom: 20px;
 }

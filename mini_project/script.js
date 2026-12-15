@@ -58,4 +58,43 @@ function displayCourses(courses){
     })
     
 }
-displayCourses(courses)
+
+function findTopRatedCourse(courses){
+    const top = courses.reduce((topCourse, course) => {
+        return topCourse.rating > course.rating ? topCourse : course;
+    })
+    return top;
+}
+
+function displayTopRatedCourse(arr){
+    const topRatedCourse = findTopRatedCourse(arr);
+     const courseUI = `<div class="course-card">
+            <h3>${formatName(topRatedCourse.name)}</h3>
+            <p>Price: ${topRatedCourse.price}</p>
+            <p>Rating: ${Math.round(topRatedCourse.rating*10)/10}</p>
+            <p>Available Languages: ${topRatedCourse.languages}</p>
+            <p>Instructor: ${formatName(topRatedCourse.mentor.name)}</p>
+            <p>Contact: ${topRatedCourse.mentor.contact}</p>
+        </div>`;
+    console.log(topRatedCourse)
+    const topCourseContainer = document.getElementById("top-course-container")
+    topCourseContainer.innerHTML = courseUI
+    
+}
+
+const displayCourseCount = () => {
+    const countContainer = document.getElementById("course-count");
+    countContainer.innerText = `${courses.length} courses`;
+}
+
+function initPage(){
+    displayCourseCount();
+    displayCourses(courses);
+    displayTopRatedCourse(courses);
+    const searchInput = document.querySelector("#search");
+    searchInput.addEventListener("input", (event)=>{
+        console.log(event.target.value)
+    })
+}
+
+initPage()
