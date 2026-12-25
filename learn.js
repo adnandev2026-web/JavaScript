@@ -3,10 +3,8 @@
 
 //  Set
 // unique elements 
-const set1 = new Set([1,2,3,1])
-
-set1.add(4)
-set1.delete(3)
+// has method
 
 
-console.log(set1.entries())
+const map1 = new Map([["name","niyas"], ["age", 20]])
+
