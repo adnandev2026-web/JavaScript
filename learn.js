@@ -5,7 +5,9 @@
 // unique elements 
 // has method
 
+let data = {a:10}
+const map1 = new Map()
+map1.set(data, "subin")
+console.log(typeof map1)
 
-const map1 = new Map([["name","niyas"], ["age", 20]])
-console.log(map1)
-
+// WeakMap

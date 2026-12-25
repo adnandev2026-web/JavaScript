@@ -1,17 +1,20 @@
-.center{
-    text-align: center;
+.center {
+  text-align: center;
 }
-.course-card{
-    background: #d9c785;
-    padding: 15px;
-    width: 300px;
-    border-radius: 20px;
+
+.course-card {
+  background: #d9c785;
+  padding: 15px;
+  width: 300px;
+  border-radius: 20px;
 }
-#course-container{
-    display: flex;
-    gap: 30px;
-    flex-wrap: wrap;
+
+#course-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
 }
-.bottomSpace{
-    margin-bottom: 20px;
+
+.bottomSpace {
+  margin-bottom: 20px;
 }
