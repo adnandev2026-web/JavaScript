@@ -7,4 +7,5 @@
 
 
 const map1 = new Map([["name","niyas"], ["age", 20]])
+console.log(map1)
 
