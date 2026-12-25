@@ -1,13 +1,13 @@
-// Set - super powered array
-// Map - super powered object
+// Object Destructuring
 
-//  Set
-// unique elements 
-// has method
+const user = {name:"niyas", age:30, isMarried: false, address:{pin:10}}
 
-let data = {a:10}
-const map1 = new Map()
-map1.set(data, "subin")
-console.log(typeof map1)
+const {name, age, isMarried, address:{pin}} = user
 
-// WeakMap
+// console.log(pin)
+
+
+// array Destructuring
+
+let data = undefined ?? 20
+console.log(typeof data)
