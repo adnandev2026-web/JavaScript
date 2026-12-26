@@ -41,6 +41,20 @@ const courses = [
   },
 ];
 
+
+try{
+  const user = `{
+    "name":"niyas,
+    "age":20,
+    "languages":[]
+}`
+console.log(JSON.parse(user))
+} catch(err){
+  console.dir(err)
+}
+
+
+
 const formatName = (name) => name.charAt(0).toUpperCase() + name.slice(1);
 
 function displayCourses(courses) {
@@ -86,7 +100,7 @@ const displayCourseCount = (courses) => {
   countContainer.innerText = `${courses.length} courses`;
 };
 function getSearchResult(arr, query) {
-  const result = arr.filter((item) => {
+  const result = arrfilter((item) => {
     return item.name.includes(query);
   });
   console.log(result);
